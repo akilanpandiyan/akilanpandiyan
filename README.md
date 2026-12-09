@@ -1,79 +1,79 @@
 # Hi, I'm Akilan Pandiyan 👋
 
-### 🤖 AI Engineer | Building Intelligent Agent Systems | Open to Work
+**Data Engineer** · 4+ years building production data pipelines on Azure, AWS and on-prem · Cerritos, California · Open to Data Engineer roles
 
-Based in Long Beach, California 📍
-
----
-
-## 🚀 About Me
-
-I'm an AI Engineer specializing in **Multi-Agent Systems** and **Agentic AI Architectures**.
-Currently building real-world AI Agent projects using CrewAI, LangGraph, and AWS Bedrock —
-focused on designing intelligent systems that think, reason, and act autonomously.
-
-- 🔭 Currently building: **AI Agent portfolio** with CrewAI, LangGraph & AutoGen
-- 🌱 Learning: **AWS Bedrock** | Short-term & Long-term Memory Architecture
-- 🎯 Goal: AI Engineer / ML Engineer role in 2026
-- 💬 Ask me about: Python, AI Agents, SQL, Docker, Multi-Agent Systems
-- 🌐 Portfolio: [akilanp1726.github.io](https://akilanp1726.github.io/AkilanPandiyan.github.io/)
-- 📫 LinkedIn: [linkedin.com/in/akilanpandiyan](https://www.linkedin.com/in/akilanpandiyan/)
-- ⚡ Fun fact: I'm building an AI agent that builds other AI agents!
+[![Portfolio](https://img.shields.io/badge/Portfolio-akilanpandiyan.github.io-0a1222?style=for-the-badge&logo=googlechrome&logoColor=white)](https://akilanpandiyan.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-akilanpandiyan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akilanpandiyan/)
+[![Resume](https://img.shields.io/badge/Resume-PDF-4ea1ff?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://akilanpandiyan.github.io/Akilan_Pandiyan_Resume.pdf)
 
 ---
 
-## 🛠️ Tech Stack
+## About me
 
-### AI & Agents
-![CrewAI](https://img.shields.io/badge/CrewAI-000000?style=for-the-badge&logo=robot&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+I design, build and maintain data pipelines that move regulated healthcare and enterprise data reliably.
 
-### Languages & Tools
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+- 🔭 **Now:** Data Engineer – QA at Infinite Computer Solutions (client: Molina Healthcare). I build Azure Data Factory pipelines from on-prem SQL Server with watermark-based incremental loads, in-pipeline data quality checks and PII masking.
+- 🏗️ **Before:**
+  - Medallion lakehouses with PySpark on Databricks and Microsoft Fabric at SCAN Health Plan
+  - Serverless AWS pipelines at CSK Foundation
+  - About 3 years of CDC, Kafka and IBM DataStage ETL on Teradata at CGI
+- 🎓 MS in Computer Science, California State University, Dominguez Hills (GPA 4.0)
+- 🤖 **On the side:** AI agents with CrewAI and LangGraph
 
----
+## Results I've delivered
 
-## 📌 Featured Projects
+| Result | Where |
+|---|---|
+| **20–30%** ETL performance gains through query tuning, partition pruning and parallel processing | CGI |
+| **35%** fewer duplicate and null records with a Medallion model and source-to-target reconciliation | SCAN Health Plan |
+| **30%** less processing time on millions of historical records | Infinite Computer Solutions |
 
-### 🤖 [My_AIRep](https://huggingface.co/spaces/apandiyan1/My_AIRep)
-> An AI Agent that represents me to potential employers — answers questions about my skills, experience, and projects autonomously.
->
-> **Stack**: CrewAI · Python · OpenAI
+## Tech stack
 
----
+**Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-## 📊 My Skills at a Glance
+**Big data and lakehouse**
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-003366?style=flat-square&logo=delta&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
 
-![Python](https://img.shields.io/badge/Python-Intermediate-3776AB?style=flat-square&logo=python&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-Building-000000?style=flat-square)
-![LangGraph](https://img.shields.io/badge/LangGraph-Building-1C3C3C?style=flat-square)
-![AutoGen](https://img.shields.io/badge/AutoGen-Building-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-Learning-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-Intermediate-2496ED?style=flat-square&logo=docker&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Intermediate-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+**Cloud**
+![Azure Data Factory](https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Synapse](https://img.shields.io/badge/Synapse_Analytics-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_S3_|_Glue_|_Lambda_|_Athena-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 
----
+**ETL and orchestration**
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![IBM DataStage](https://img.shields.io/badge/IBM_DataStage-052FAD?style=flat-square&logo=ibm&logoColor=white)
+![SSIS](https://img.shields.io/badge/SSIS-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 
-## 🤝 Let's Connect!
+**Databases**
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![Teradata](https://img.shields.io/badge/Teradata-F37440?style=flat-square&logo=teradata&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![DB2](https://img.shields.io/badge/IBM_DB2-052FAD?style=flat-square&logo=ibm&logoColor=white)
 
-I'm actively looking for **AI Engineer / ML Engineer** opportunities.
-If you're building something interesting in the AI Agent space — let's talk!
+**BI and DevOps**
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akilanpandiyan/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white)](https://akilanp1726.github.io/AkilanPandiyan.github.io/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkilanP1726)
+## Featured
 
----
+- 🌐 **[Portfolio](https://akilanpandiyan.github.io/)**: experience, project case studies with pipeline diagrams, and my resume.
+- 🤖 **[My_AIRep](https://huggingface.co/spaces/apandiyan1/My_AIRep)**: an AI agent that answers employers' questions about my skills and experience (CrewAI, Python, OpenAI).
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AkilanP1726&color=blue&style=flat-square&label=Profile+Views" />
-</p>
+## Let's connect
 
-> *"Building AI agents today that will power businesses tomorrow."* 🚀
+📫 [akilanplsql@gmail.com](mailto:akilanplsql@gmail.com) · [LinkedIn](https://www.linkedin.com/in/akilanpandiyan/) · [Portfolio](https://akilanpandiyan.github.io/)
